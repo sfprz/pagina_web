@@ -172,10 +172,30 @@ body {
     margin-bottom: 16px;
 }
 
-#funcionalidades {
+.seccion {
+    padding: 60px 0;
+}
+
+.contenedor {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 60px 8%;
+    padding: 0 8%;
+}
+
+.seccion-clara {
+    background-color: white;
+}
+
+.seccion-clara .tarjetas article {
+    background-color: var(--fondo);
+}
+
+.seccion-oscura {
+    background-color: var(--azul-principal);
+}
+
+.seccion-oscura .subtitulo-seccion {
+    color: white;
 }
 
 #funcionalidades h2 {
@@ -209,6 +229,11 @@ body {
     margin-bottom: 14px;
 }
 
+.tarjetas article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(11, 37, 69, 0.12);
+}
+
 .tarjetas .icono {
     display: inline-block;
     font-size: 1.4rem;
@@ -228,15 +253,9 @@ body {
     margin: 0;
 }
 
-#comofunciona {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 40px 8% 60px;
-}
-
 #comofunciona h2 {
     font-size: 2rem;
-    color: var(--azul-principal);
+    color: white;
     margin: 0 0 8px 0;
 }
 
@@ -252,34 +271,43 @@ body {
 }
 
 .pasos article {
-    background-color: white;
+    background-color: rgb(251, 253, 255);
     border-radius: 14px;
-    padding: 20px;
-    border: 1px solid #e2e8f0;
-    box-shadow: 0 8px 24px rgba(11, 37, 69, 0.06);
+    padding: 26px 22px;
+    border-top: 4px solid var(--turquesa);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pasos article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
 }
 
 .paso-numero {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 34px;
-    height: 34px;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
     background-color: var(--turquesa);
     color: var(--azul-principal);
+    font-size: 1.1rem;
     font-weight: 700;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
 }
 
 .pasos article h3 {
-    font-size: 1.05rem;
+    font-size: 1.1rem;
+    line-height: 1.3;
     color: var(--azul-medio);
-    margin: 0 0 8px 0;
+    margin: 0 0 10px 0;
 }
 
 .pasos article p {
-    font-size: 0.92rem;
+    font-size: 0.95rem;
+    color: var(--texto);
     margin: 0;
 }
 
