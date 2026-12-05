@@ -1,84 +1,298 @@
-selector 
-*{
-    font-family: 'Poppins', sans-serif;
-    font-family: 'Times New Roman', Times, serif
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --azul-principal: #0B2545;
+    --azul-medio: #134074;
+    --turquesa: #13A89E;
+    --fondo: #F4F7FA;
+    --texto: #1B2733;
 }
 
 body {
     font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
 }
 
-:root {
-    font-family: 'Helvetica Neue', sans-serif;
-}
-
-*{
-    box-sizing: border-box;
-}
-
-html { 
-    scroll-behavior: smooth; 
+.main-banner {
+    background: linear-gradient(135deg, var(--azul-principal), var(--azul-medio));
+    color: white;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
 }
 
 .main-menu {
-    background-color: #4A3426;
-    padding: 0.1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--azul-principal);
+    padding: 0.5rem 20px;
     display: flex;
     align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .main-menu ul {
     margin: 0;
+    padding: 0;
     display: flex;
     list-style: none;
     justify-content: center;
-    gap: 80px;
-    align-items: center;
+    gap: 50px;
     flex: 1;
 }
 
 .main-menu a {
     text-decoration: none;
-    font-weight: bold;
-    color: #e3ac99;
-    font-size: 1.0rem;
+    font-weight: 600;
+    color: white;
     transition: color 0.3s ease;
 }
 
 .main-menu a:hover {
-    color: #f3c297;
+    color: var(--turquesa);
 }
-
 
 .main-menu .contacto-rapido a {
-    background-color: #797358;
-    padding: 1px 15px;
-    border-radius: 10px;
-    text-decoration: none;
+    background-color: var(--turquesa);
+    color: var(--azul-principal);
+    padding: 8px 18px;
+    border-radius: 20px;
     font-size: 0.9rem;
-    color: #fffcfb;
-    font-weight: bold;
-    margin-right: 20px;
-    transition: color 0.3s ease;
+    transition: background-color 0.3s ease;
 }
 
-.contacto-rapido a:hover {
-    color: #ffffff;
+.main-menu .contacto-rapido a:hover {
+    background-color: white;
+    color: var(--azul-principal);
 }
 
-.main-banner {
-    background-image: linear-gradient(rgba(52, 36, 26, 0.5), rgba(33, 17, 7, 0.5)), url('../images/imagen-4.jpg');
-    background-size: cover;
-    background-position: center;
-    height: 90px;
+.banner-texto {
+    flex: 1;
+    min-width: 280px;
+    max-width: 560px;
+}
+
+.main-banner h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 15px 0;
+}
+
+.banner-frase {
+    font-size: 1.1rem;
+    color: #D9E6F2;
+    margin: 0 0 25px 0;
+}
+
+.banner-botones {
     display: flex;
-    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.boton-principal,
+.boton-secundario {
+    padding: 12px 26px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.boton-principal {
+    background-color: var(--turquesa);
+    color: var(--azul-principal);
+}
+
+.boton-principal:hover {
+    background-color: white;
+}
+
+.boton-secundario {
+    border: 2px solid white;
+    color: white;
+}
+
+.boton-secundario:hover {
+    background-color: white;
+    color: var(--azul-principal);
+}
+
+.tarjeta-visual {
+    width: 320px;
+    height: 200px;
+    background: linear-gradient(135deg, var(--turquesa), var(--azul-medio));
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    transform: rotate(-5deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tarjeta-chip {
+    width: 45px;
+    height: 35px;
+    background-color: #E8D28A;
+    border-radius: 6px;
+}
+
+.tarjeta-numero {
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.tarjeta-datos {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+.tarjetas article img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+#funcionalidades {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 8%;
+}
+
+#funcionalidades h2 {
+    font-size: 2rem;
+    color: var(--azul-principal);
+    margin: 0 0 28px 0;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 24px;
+}
+
+.tarjetas article {
+    flex: 1 1 0; 
+    min-width: 0; 
+    background-color: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(11, 37, 69, 0.08);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjetas article img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.tarjetas .icono {
+    display: inline-block;
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+}
+
+.tarjetas article h3 {
+    font-size: 1.1rem;
+    color: var(--azul-medio);
+    margin: 4px 0 10px 0;
+    line-height: 1.3;
+}
+
+.tarjetas article p {
+    font-size: 0.95rem;
+    color: var(--texto);
+    margin: 0;
+}
+
+#comofunciona {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 8% 60px;
+}
+
+#comofunciona h2 {
+    font-size: 2rem;
+    color: var(--azul-principal);
+    margin: 0 0 8px 0;
+}
+
+.subtitulo-seccion {
+    color: var(--texto);
+    margin: 0 0 28px 0;
+}
+
+.pasos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pasos article {
+    background-color: white;
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(11, 37, 69, 0.06);
+}
+
+.paso-numero {
+    display: inline-flex;
     align-items: center;
-    text-align: center;
-    color: #fff9f6;
-    font-size: 1.5rem;
-    font-weight: 650;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: var(--turquesa);
+    color: var(--azul-principal);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.pasos article h3 {
+    font-size: 1.05rem;
+    color: var(--azul-medio);
+    margin: 0 0 8px 0;
+}
+
+.pasos article p {
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+@media (width >= 768px) {
+    .pasos {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .pasos article {
+        flex: 1 1 0;
+        min-width: 0;
+    }
 }
 
 

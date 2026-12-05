@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mi Página Web</title>
+        <title>SpendKey</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -11,51 +11,95 @@
     </head>
     
     <body>
-        <header>
-            <nav class="main-menu">
-                <ul>
-                    <li> <a href="#servicios"> Servicios </a> </li>
-                    <li> <a href="#galeria"> Galería </a> </li>
-                    <li> <a href="#nosotros"> Nosotros </a> </li>
-                </ul>
-                <div class="contacto-rapido">
-                    <!-- poner numero -->
-                    <a href="#">Contáctate con nosotros</a>
-                </div>
-            </nav>
-            <div class="main-banner">
-                <h1>Bienvenidos a mi página web</h1>
+    <header>
+        <nav class="main-menu">
+            <ul>
+                <li><a href="#funcionalidades">Funcionalidades</a></li>
+                <li><a href="#objetivos">Objetivos</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+            </ul>
+            <div class="contacto-rapido">
+                <a href="#">Iniciar sesión</a>
             </div>
-        </header>
+        </nav>
+        <div class="main-banner">
+            <div class="banner-texto">
+                <h1>SpendKey</h1>
+                <p class="banner-frase">Tu crédito, bajo tu control. Solicita, gestiona y protege tus tarjetas de crédito desde un solo lugar.</p>
+                <div class="banner-botones">
+                    <a href="#" class="boton-principal">Solicitar tarjeta</a>
+                    <a href="#comofunciona" class="boton-secundario">Cómo funciona</a>
+                </div>
+            </div>
+            <div class="tarjeta-visual">
+                <div class="tarjeta-chip"></div>
+                <p class="tarjeta-numero">•••• •••• •••• 4821</p>
+                <div class="tarjeta-datos">
+                    <span>NOMBRE APELLIDO</span>
+                    <span>08/29</span>
+                </div>
+            </div>
+        </div>
+    </header>
         <main>
-            <section id="servicios">
-                <h2>Servicios</h2>
+            <section id="funcionalidades">
+                <h2>Funcionalidades</h2>
                 <div class="tarjetas">
                     <article>
-                        <h3>Muebles a medida</h3>
-                        <p>Diseñamos y fabricamos muebles a medida para tu hogar o negocio.</p>
+                        <img src="./assets/images/imagen-1.jpg" alt="Persona haciendo una compra en línea con su celular">
+                        <span class="icono">⚡</span>
+                        <h3>Emisión y activación digital inmediata</h3>
+                        <p>Una vez aprobada tu solicitud, recibes de forma automática una tarjeta virtual lista para compras en línea, mientras se gestiona el envío de la física.</p>
                     </article>
                     <article>
-                        <h3>Decoración de interiores</h3>
-                        <p>Diseñamos espacios de interiores para que se vean increíbles.</p>
+                        <img src="./assets/images/imagen-2.jpg" alt="Persona usando su tarjeta de crédito en un comercio">
+                        <span class="icono">📊</span>
+                        <h3>Panel de control en tiempo real</h3>
+                        <p>Accede a tu información financiera en cualquier momento y desde cualquier dispositivo.</p>
+                    </article>
+                    <article>
+                        <img src="./assets/images/imagen-3.jpg" alt="seguridad de tarjeta de crédito">
+                        <span class="icono">🔒</span>
+                        <h3>Seguridad dinámica y autogestión</h3>
+                        <p>Usa un CVV temporal para tus compras en línea y congela, bloquea o solicita la reposición de tu tarjeta con un solo clic.</p>
                     </article>
                 </div>
             </section>
-            <section id="galeria">
-                <h2>Galería</h2>
-                <p>Imágenes de nuestro trabajo.</p>
-                <div class="galeria">
-                    <img src="./assets/images/imagen-1.jpg" alt="Acabado en madera">
-                    <img src="./assets/images/imagen-2.jpg" alt="Mueble de madera">
-                    <img src="./assets/images/imagen-3.jpg" alt="Decoración de interior en madera">
+            <section id="comofunciona">
+                <h2>Cómo funciona</h2>
+                <p class="descripcion">Descubre cómo nuestro proceso de trabajo funciona.</p>
+                <div class="pasos">
+                    <article>
+                        <span class="paso-numero">1</span>
+                        <h3>Solicita tu tarjeta</h3>
+                        <p>Completa tu solicitud en línea y el área de crédito la evalúa bajo las políticas de riesgo del banco.</p>
+                    </article>
+                    <article>
+                        <span class="paso-numero">2</span>
+                        <h3>Usa tu tarjeta virtual al instante</h3>
+                        <p>Si es aprobada, obtienes tu tarjeta virtual lista para compras en línea y puedes pedir o seguir el envío de la física.</p>
+                    </article>
+                    <article>
+                        <span class="paso-numero">3</span>
+                        <h3>Controla tu cupo y canales</h3>
+                        <p>Revisa movimientos en tiempo real, consulta tu cupo disponible y ajusta límites o canales de compra.</p>
+                    </article>
+                    <article>
+                        <span class="paso-numero">4</span>
+                        <h3>Protege tu tarjeta al instante</h3>
+                        <p>Genera un CVV dinámico para compras web, congela o bloquea tu tarjeta y reporta movimientos sospechosos.</p>
+                    </article>
                 </div>
             </section>
-            <section id="nosotros">
-                <h2>Nosotros</h2>
-                <p>Conoce más sobre nosotros y quiénes somos.</p>
+            <section id="objetivos">
+                <h2>Objetivos</h2>
+                <p>Nuestros objetivos son proporcionar una experiencia financiera segura y eficiente para nuestros clientes.</p>
             </section>
-        </main>
         <footer>
+            <section id="equipo">
+                <h2>Equipo</h2>
+                <p>Conoce al equipo detrás de nuestro éxito.</p>
+            </section>
             <section>
                 <h3>Información del programador</h3> 
                 <a href="https://github.com/sfprz" target="_blank" rel="noopener">Github</a>
@@ -63,7 +107,7 @@
                 <a href="#">Contáctate</a>
             </section>
         </footer>
-    
+    </main>
 </body>
 
 </html>
