@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Solicitar tarjeta | SpendKey</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/styles.css">
+    </head>
+
+    <body>
+        <header>
+            <nav class="main-menu">
+                <ul>
+                    <li><a href="index.html#funcionalidades">Funcionalidades</a></li>
+                    <li><a href="index.html#objetivos">Objetivos</a></li>
+                    <li><a href="index.html#equipo">Equipo</a></li>
+                </ul>
+                <div class="contacto-rapido">
+                    <a href="#">Iniciar sesión</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="seccion">
+                <div class="contenedor">
+                <a href="index.html" class="enlace-volver">← Volver al inicio</a>
+                    <h2>Solicita tu tarjeta</h2>
+                    <p class="subtitulo-seccion">Completa tus datos y el banco evaluará tu solicitud. Solo puedes tener una solicitud en proceso a la vez.</p>
+                    <form class="formulario" action="#">
+                        <div class="formulario-grid">
+                            <div class="campo campo-completo">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+                            <div class="campo">
+                                <label for="tipo-documento">Tipo de documento</label>
+                                <select id="tipo-documento" name="tipo-documento" required>
+                                    <option value="">Selecciona una opción</option>
+                                    <option>Cédula de ciudadanía</option>
+                                    <option>Cédula de extranjería</option>
+                                    <option>Pasaporte</option>
+                                </select>
+                            </div>
+                            <div class="campo">
+                                <label for="documento">Número de documento</label>
+                                <input type="text" id="documento" name="documento" required>
+                            </div>
+                            <div class="campo">
+                                <label for="correo">Correo electrónico</label>
+                                <input type="email" id="correo" name="correo" required>
+                            </div>
+                            <div class="campo">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" required>
+                            </div>
+                            <div class="campo">
+                                <label for="ocupacion">Ocupación</label>
+                                <select id="ocupacion" name="ocupacion" required>
+                                    <option value="">Selecciona una opción</option>
+                                    <option>Empleado</option>
+                                    <option>Independiente</option>
+                                    <option>Pensionado</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="campo">
+                                <label for="ingresos">Ingresos mensuales</label>
+                                <input type="number" id="ingresos" name="ingresos" min="0" required>
+                            </div>
+                        </div>
+
+                        <label class="autorizacion">
+                            <input type="checkbox" required>
+                            Autorizo el tratamiento de mis datos personales.
+                        </label>
+
+                        <button type="submit" class="boton-enviar">Enviar solicitud</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+            <footer class="footer">
+                <div class="contenedor">
+                    <div class="footer-columnas">
+                        <div class="footer-marca">
+                            <h3>SpendKey</h3>
+                            <p>Tu crédito, bajo tu control.</p>
+                        </div>
+                        <div class="footer-persona">
+                            <h4>Dana Sofia Perez</h4>
+                            <p>Diseño y desarrollo</p>
+                        </div>
+                        <div class="footer-persona">
+                            <h4>Danna Camila Aristizabal</h4>
+                            <p>Análisis y documentación</p>
+                        </div>
+            </footer>
+    </body>
+</html>
